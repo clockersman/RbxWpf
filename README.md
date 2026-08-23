@@ -4,7 +4,7 @@ RbxWpf is an simple / advanced project made only by me that is basically the 201
 
 # Credits
 
-**ROBLOX** : for welp, not contributin but everything.. (this repo might get deleted)
+**ROBLOX** : for welp, not contributin but everything..
 
 **Intellsidecom** : for the source tree of roblox, and the website. (mainly used as reference)
 
